@@ -4,7 +4,7 @@
  
 - **Sujet choisi** : n°1 – CTF (Capture The Flag)
 - **Groupe** : [Prénom NOM], [Prénom NOM], [Prénom NOM]
-- **Outil de modélisation** : Looping (fichier source : [`Looping1.loo`](MCD/Looping1.loo))
+- **Outil de modélisation** : Looping (fichier source : [`Looping1.loo`](Looping1.loo))
  
 ---
  
@@ -33,8 +33,6 @@ Cette première partie consiste à produire un **MCD normalisé en 3FN** qui cou
 ## 2. Le MCD
  
 ![MCD de la plateforme CTF](images/MCD.png)
- 
-> Notation : les cardinalités `(min,max)` sont écrites du côté de l'entité concernée.
  
 ---
  
@@ -210,8 +208,6 @@ Le mot de passe et le flag attendu ne sont **jamais stockés en clair** : `mot_d
  
 ## 7. Règles de gestion non exprimables dans le MCD
  
-Ces règles seront mises en œuvre en partie 2 (contraintes SQL, triggers, requêtes).
- 
 1. **Unicité** de `pseudo` (identifiant), de `email` et du `nom` d'équipe.
 2. **Exclusivité des rôles** : un participant ne peut pas être à la fois joueur et organisateur.
 3. **Capitaine membre de son équipe** : le joueur relié par *diriger* doit aussi être relié à cette équipe par *rejoindre*.
@@ -228,11 +224,11 @@ Ces règles seront mises en œuvre en partie 2 (contraintes SQL, triggers, requ�
  
 ## 8. Organisation du travail
  
-| Membre | Contributions |
-|---|---|
-| [Prénom NOM] | [à compléter] |
-| [Prénom NOM] | [à compléter] |
-| [Prénom NOM] | [à compléter] |
+| Membre | 
+|---|
+| Aleksandrs Dementjebs (Dementik-Aleks)|  |
+| Gael Tambaye (gaeldtby) |
+| Kerem Uslu (Kerem33000) |
  
 ---
  
