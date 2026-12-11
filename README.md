@@ -16,8 +16,8 @@
 4. [Associations et cardinalités](#4-associations-et-cardinalités)
 5. [Choix de modélisation](#5-choix-de-modélisation)
 6. [Justification de la 3FN](#6-justification-de-la-3fn)
-7. [Organisation du travail](#8-organisation-du-travail)
-8. [Structure du dépôt](#9-structure-du-dépôt)
+7. [Organisation du travail](#7-organisation-du-travail)
+8. [Structure du dépôt](#8-structure-du-dépôt)
  
 ---
  
