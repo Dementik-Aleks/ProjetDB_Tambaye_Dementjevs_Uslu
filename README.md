@@ -30,7 +30,7 @@ Cette première partie consiste à produire un **MCD normalisé en 3FN** qui cou
  
 ## 2. Le MCD
  
-![MCD de la plateforme CTF](images/MCD.png)
+![MCD de la plateforme CTF](images/picture.png)
  
 ---
  
