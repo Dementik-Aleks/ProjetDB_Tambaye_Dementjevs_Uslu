@@ -1,0 +1,7 @@
+Je travaille sur une base de données plateforme de CTF.
+Voici mon schéma MPD en PJ.
+Génère une insertion de données avec ce schema.
+- 100 participants, dont 90 joueurs et 10 organisateurs
+- Des équipes de tailles différentes (de 1 à 5 membres), chacune avec un capitaine membre de son équipe
+- 10 événements, chacun avec des épreuves différentes
+- Beaucoup d'indices et de soumissions (environ 1500 soumissions)
