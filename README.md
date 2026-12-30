@@ -16,8 +16,9 @@
 4. [Associations et cardinalités](#4-associations-et-cardinalités)
 5. [Choix de modélisation](#5-choix-de-modélisation)
 6. [Justification de la 3FN](#6-justification-de-la-3fn)
-7. [Organisation du travail](#7-organisation-du-travail)
-8. [Structure du dépôt](#8-structure-du-dépôt)
+7. [Le MLD](#7-le-mld)
+9. [Organisation du travail](#8-organisation-du-travail)
+10. [Structure du dépôt](#9-structure-du-dépôt)
  
 ---
  
@@ -188,8 +189,28 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
   - Les informations du participant (e-mail, pays…) ne sont pas dupliquées dans Joueur et Organisateur.
 
 ---
+
+## 7. Le MCD 
+
+- **Participant** = (pseudo VARCHAR(50), email VARCHAR(50), mot_de_passe_hash VARCHAR(50), pays VARCHAR(50), date_inscription DATE);
+- **Evenement** = (id_evenement VARCHAR(50), nom VARCHAR(50), debut DATETIME, fin DATETIME, description VARCHAR(511));
+- **Epreuves** = (id_epreuve VARCHAR(50), domaine VARCHAR(255), titre VARCHAR(255), enonce VARCHAR(255), niveau VARCHAR(50), points INT, flag_hash VARCHAR(255), #id_evenement);
+- **Soumission** = (id_soumission VARCHAR(50), flag_propose VARCHAR(255), date_heure DATETIME, resultat VARCHAR(50), #id_epreuve);
+- **Indice** = (id_indice VARCHAR(50), texte VARCHAR(255), cout INT, #id_epreuve);
+- **Organisateur** = (pseudo VARCHAR(50), #pseudo_1);
+- **Joueur** = (pseudo VARCHAR(255), #pseudo_1);
+- **Equipe** = (id_equipe INT, nom VARCHAR(50), #pseudo);
+- **rejoindre** = (#pseudo, date_arrivee DATE, #id_equipe);
+- **participer** = (#id_equipe, #id_evenement, date_inscription DATE, date_disqualification DATE, motif VARCHAR(255));
+- **créer** = (#id_evenement, date_création DATE, #pseudo);
+- **soumettre** = (#id_soumission, #pseudo);
+- **debloquer** = (#id_equipe, #id_indice, date_deblocage DATE);
+- **rediger** = (#id_epreuve, date_creation DATE, #pseudo);
+
  
-## 7. Organisation du travail
+---
+
+## 8. Organisation du travail
  
 | Membre | 
 |---|
@@ -199,7 +220,7 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
  
 ---
  
-## 8. Structure du dépôt
+## 9. Structure du dépôt
  
 ```
 .
