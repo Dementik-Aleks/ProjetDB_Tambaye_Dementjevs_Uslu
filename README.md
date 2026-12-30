@@ -227,6 +227,6 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 ├── README.md          # ce rapport
 ├── Looping1.loo   # fichier source Looping
 └── images/
-    └── mcd.png        # capture d'écran du MCD
+    └── picture.png   # capture d'écran du MCD  
 ```
  
