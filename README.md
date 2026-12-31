@@ -252,9 +252,9 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 .
 └── Modele bd
     ├── 1_creation.sql  # ce fichier contient les tables
-    ├── Prompt_IAg.txt  # prompt permettant de générer un remplissage des tables 
     ├── 2_insertion.sql  # ce fichier contient le remplissage des tables
-    └── 3_interrogation.sql  # ce fichier contient les requêtes SQL selon le scénario 
+    ├── 3_interrogation.sql  # ce fichier contient les requêtes SQL selon le scénario
+    └── Prompt_IAg.txt  # prompt permettant de générer un remplissage des tables
 ```
 
 
