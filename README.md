@@ -224,7 +224,7 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 ## Sommaire
  
 1. [Le MLD](#1-le-mld)
-2. [Structure du dépôt (SQL)](#8-structure-du-dépôt-(sql))
+2. [Structure du dépôt (SQL)](#2-structure-du-dépôt-(sql))
  
 ---
 
@@ -250,10 +250,6 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 
 ```
 .
-├── README.md          # ce rapport
-├── Looping1.loo   # fichier source Looping
-├── image/
-    └── picture.png  # capture d'écran du MCD
 └── Modele bd
     ├── 1_creation.sql  # ce fichier contient les tables
     ├── 2_insertion.sql  # ce fichier contient le remplissage des tables
