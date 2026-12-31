@@ -209,6 +209,10 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
     └── picture.png   # capture d'écran du MCD  
 ```
 
+---
+---
+
+
 **Partie 2 : conception du MCD (méthode MERISE)**
  
 - **Sujet choisi** : n°1 – CTF (Capture The Flag)
