@@ -16,9 +16,8 @@
 4. [Associations et cardinalités](#4-associations-et-cardinalités)
 5. [Choix de modélisation](#5-choix-de-modélisation)
 6. [Justification de la 3FN](#6-justification-de-la-3fn)
-7. [Le MLD](#7-le-mld)
-9. [Organisation du travail](#8-organisation-du-travail)
-10. [Structure du dépôt](#9-structure-du-dépôt)
+7. [Organisation du travail](#7-organisation-du-travail)
+8. [Structure du dépôt](#8-structure-du-dépôt)
  
 ---
  
@@ -190,8 +189,42 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 
 ---
 
-## 7. Le MCD 
+## 7. Organisation du travail
+ 
+| Membre | 
+|---|
+| Aleksandrs Dementjebs (Dementik-Aleks)|  |
+| Gael Tambaye (gaeldtby) |
+| Kerem Uslu (Kerem33000) |
+ 
+---
+ 
+## 8. Structure du dépôt
+ 
+```
+.
+├── README.md          # ce rapport
+├── Looping1.loo   # fichier source Looping
+└── images/
+    └── picture.png   # capture d'écran du MCD  
+```
 
+**Partie 2 : conception du MCD (méthode MERISE)**
+ 
+- **Sujet choisi** : n°1 – CTF (Capture The Flag)
+- **Outil** : MYSQL Workbrench (fichier source : [`1_creation`](1_creation.sql)
+                                                 [`2_insertion`](2_insertion.sql)
+                                                 [`3_interrogation`](3_interrogation.sql))
+---
+
+## Sommaire
+ 
+1. [Le MLD](#1-le-mld)
+2. [Structure du dépôt (SQL)](#8-structure-du-dépôt-(sql))
+ 
+---
+
+## 1. Le MLD 
 - **Participant** = (pseudo VARCHAR(50), email VARCHAR(50), mot_de_passe_hash VARCHAR(50), pays VARCHAR(50), date_inscription DATE);
 - **Evenement** = (id_evenement VARCHAR(50), nom VARCHAR(50), debut DATETIME, fin DATETIME, description VARCHAR(511));
 - **Epreuves** = (id_epreuve VARCHAR(50), domaine VARCHAR(255), titre VARCHAR(255), enonce VARCHAR(255), niveau VARCHAR(50), points INT, flag_hash VARCHAR(255), #id_evenement);
@@ -207,26 +240,21 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 - **debloquer** = (#id_equipe, #id_indice, date_deblocage DATE);
 - **rediger** = (#id_epreuve, date_creation DATE, #pseudo);
 
- 
 ---
 
-## 8. Organisation du travail
- 
-| Membre | 
-|---|
-| Aleksandrs Dementjebs (Dementik-Aleks)|  |
-| Gael Tambaye (gaeldtby) |
-| Kerem Uslu (Kerem33000) |
- 
----
- 
-## 9. Structure du dépôt
- 
+## 2. Structure du dépôt (SQL)
+
 ```
 .
 ├── README.md          # ce rapport
 ├── Looping1.loo   # fichier source Looping
-└── images/
-    └── picture.png   # capture d'écran du MCD  
+├── image/
+    └── picture.png  # capture d'écran du MCD
+└── Modele bd
+    ├── 1_creation.sql  # ce fichier contient les tables
+    ├── 2_insertion.sql  # ce fichier contient le remplissage des tables
+    └── 3_interrogation.sql  # ce fichier contient les requêtes SQL selon le scénario 
 ```
+
+
  
