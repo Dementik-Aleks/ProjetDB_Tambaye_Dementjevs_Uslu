@@ -213,7 +213,7 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
 ---
 
 
-**Partie 2 : conception du MCD (méthode MERISE)**
+## **Partie 2 : conception du MCD (méthode MERISE)**
  
 - **Sujet choisi** : n°1 – CTF (Capture The Flag)
 - **Outil** : MYSQL Workbrench (fichier source : [`1_creation`](1_creation.sql)
