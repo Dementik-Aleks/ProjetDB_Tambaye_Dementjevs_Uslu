@@ -254,7 +254,8 @@ Créer un événement et rédiger une épreuve sont deux faits différents. Une 
     ├── 1_creation.sql  # ce fichier contient les tables
     ├── 2_insertion.sql  # ce fichier contient le remplissage des tables
     ├── 3_interrogation.sql  # ce fichier contient les requêtes SQL selon le scénario
-    └── Prompt_IAg.txt  # prompt permettant de générer un remplissage des tables
+    ├── Prompt_IAg.txt  # prompt permettant de générer un remplissage des tables
+    └── mld  # fichier ayant la mld
 ```
 
 
